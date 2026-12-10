@@ -1,0 +1,39 @@
+/* ===== Probetag Vertrieb (baut auf termin-bestaetigt.css auf) ===== */
+.pt-zwei { display: grid; gap: 32px; align-items: center; }
+@media (min-width: 900px) { .pt-zwei { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 56px; } }
+.pt-text { max-width: 60ch; }
+.pt-fakten { display: flex; flex-wrap: wrap; gap: 10px 24px; margin: 24px 0 0; padding: 0; list-style: none; font-weight: 700; color: #211A1A; }
+.pt-fakten li { display: inline-flex; align-items: center; gap: 8px; }
+.pt-fakten svg { color: #FF6F3A; flex: none; }
+
+.pt-weg { display: grid; gap: 16px; margin: 48px 0 0; padding: 0; list-style: none; counter-reset: none; }
+@media (min-width: 700px) { .pt-weg { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .pt-weg { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.pt-weg-schritt { height: 100%; padding: 24px; border-radius: 20px; background: #fff; border: 1px solid #DEDCD2; box-shadow: 0 8px 24px rgba(33, 26, 26, .06); }
+.pt-weg-nr { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 9999px; background: #FF6F3A; color: #211A1A; font-weight: 700; }
+.pt-weg-titel { margin: 16px 0 0; font-family: 'PT Serif', Georgia, serif; font-size: 21px; font-weight: 700; color: #211A1A; }
+.pt-weg-text { margin: 8px 0 0; font-size: 16px; line-height: 1.55; color: #56504E; }
+
+.pt-werte { display: grid; gap: 16px; margin: 48px 0 0; padding: 0; list-style: none; }
+@media (min-width: 700px) { .pt-werte { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .pt-werte { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.pt-wert { height: 100%; padding: 26px; border-radius: 20px; background: #3A3433; border: 1px solid rgba(212, 209, 203, .18); }
+.pt-wert-titel { margin: 0; font-family: 'PT Serif', Georgia, serif; font-size: 22px; font-weight: 700; line-height: 1.25; color: #fff; }
+.pt-wert-titel::before { content: ''; display: block; width: 32px; height: 3px; margin-bottom: 16px; border-radius: 3px; background: #FF6F3A; }
+.pt-wert-text { margin: 10px 0 0; font-size: 16px; line-height: 1.55; color: #D4D1CB; }
+
+.pt-nummern { display: grid; gap: 14px; margin: 20px 0 0; padding: 0; list-style: none; counter-reset: pt; }
+.pt-nummern li { counter-increment: pt; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; line-height: 1.55; }
+.pt-nummern li::before { content: counter(pt); display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9999px; background: #FF6F3A; color: #211A1A; font-weight: 700; font-size: 15px; }
+.pt-liste-hell li { color: #fff; }
+
+.pt-faq { max-width: 860px; margin: 40px auto 0; }
+
+.pt-team { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 48px 0 0; padding: 0; list-style: none; }
+@media (min-width: 700px) { .pt-team { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .pt-team { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.pt-person { text-align: center; }
+.pt-foto { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 20px; background: #F5F4F1; }
+.pt-foto-leer { display: grid; place-items: center; font-family: 'PT Serif', Georgia, serif; font-size: 32px; font-weight: 700; color: #A84B2A; }
+.pt-name { margin: 12px 0 0; font-family: 'PT Serif', Georgia, serif; font-size: 19px; font-weight: 700; color: #211A1A; }
+.pt-rolle { margin: 2px 0 0; font-size: 15px; color: #56504E; }
