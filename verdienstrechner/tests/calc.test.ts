@@ -39,8 +39,8 @@ describe('berechne', () => {
   it('Szenarien liefern die erwarteten Summen', () => {
     const mit = (id: string) => berechne({ ...STANDARD, ...SZENARIEN.find((s) => s.id === id)!.werte });
     expect(mit('einstieg').gesamt).toBe(1500 + 4 * 520); // 15 x 100 + 40 Termine x 10 %
-    expect(mit('solide').gesamt).toBe(2000 + 7.2 * 520); // 60 Termine x 12 %
-    expect(mit('top').gesamt).toBe(2000 + 15 * 520); // 100 Termine x 15 %
+    expect(mit('solide').gesamt).toBe(2000 + 12 * 520); // 100 Termine x 12 %
+    expect(mit('top').gesamt).toBe(2000 + 27 * 520); // 180 Termine x 15 %
   });
 });
 

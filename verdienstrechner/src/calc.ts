@@ -41,8 +41,8 @@ export const REALISTISCHE_QUOTE = { von: 10, bis: 15 };
 
 export const SZENARIEN: { id: string; name: string; werte: Partial<Eingaben> }[] = [
   { id: 'einstieg', name: 'Einstieg', werte: { tage: 20, ziel: 15, termine: 2, quote: 10 } },
-  { id: 'solide', name: 'Solide', werte: { tage: 20, ziel: 20, termine: 3, quote: 12 } },
-  { id: 'top', name: 'Top', werte: { tage: 20, ziel: 20, termine: 5, quote: 15 } },
+  { id: 'solide', name: 'Solide', werte: { tage: 20, ziel: 20, termine: 5, quote: 12 } },
+  { id: 'top', name: 'Top', werte: { tage: 20, ziel: 20, termine: 9, quote: 15 } },
 ];
 
 const runden = (wert: number, stellen: number) => {
