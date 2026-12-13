@@ -1,5 +1,9 @@
-import { describe, expect, it } from 'vitest';
-import { begrenzen, berechne, STANDARD, SZENARIEN } from '../src/calc';
+// Läuft mit dem eingebauten Test-Runner von Node 22 (npm test), ohne Zusatzpakete.
+import { describe, it } from 'node:test';
+import { strictEqual } from 'node:assert/strict';
+import { begrenzen, berechne, STANDARD, SZENARIEN } from '../src/calc.ts';
+
+const expect = (ist: unknown) => ({ toBe: (soll: unknown) => strictEqual(ist, soll) });
 
 describe('berechne', () => {
   it('rechnet das Beispiel aus der Vorgabe', () => {

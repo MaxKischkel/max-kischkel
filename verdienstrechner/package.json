@@ -7,11 +7,13 @@
     "dev": "vite --host 0.0.0.0 --port 5173",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0 --port 5173",
-    "test": "vitest run"
+    "test": "node --experimental-strip-types --no-warnings --test tests/calc.test.ts"
   },
   "devDependencies": {
     "typescript": "5.9.3",
-    "vite": "6.4.6",
-    "vitest": "3.2.7"
+    "vite": "6.4.6"
+  },
+  "engines": {
+    "node": ">=22.6"
   }
 }
