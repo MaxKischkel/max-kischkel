@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verdienstrechner Vertrieb | Kischkel Personal</title>
+    <meta name="description" content="Rechne live aus, was du als freier Vertriebler bei Kischkel Personal im Monat verdienen kannst: Tagesfixum plus Provision." />
+    <!-- Nur für Bewerber: nicht in Suchmaschinen aufnehmen -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kischkel Personal" />
+    <meta property="og:title" content="Was kannst du bei Kischkel Personal verdienen?" />
+    <meta property="og:description" content="Tagesfixum plus Provision: Rechne live aus, was im Vertrieb bei uns drin ist." />
+    <meta property="og:image" content="%SITE_URL%/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="de_DE" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#FAF7F2" />
+    <link rel="icon" href="/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="seite">
+      <header class="kopf">
+        <img src="/logo.png" alt="Kischkel Personal" class="logo" id="logo" width="180" height="48" />
+        <span class="logo-text" id="logo-text" hidden>Kischkel Personal</span>
+        <p class="kicker">Verdienstrechner Vertrieb</p>
+        <h1>Was kannst du bei uns verdienen?</h1>
+        <p class="einleitung">Tagesfixum plus Provision auf die Abschlüsse aus deinen Terminen. Verschieb die Regler und sieh live, was im Monat drin ist.</p>
+      </header>
+
+      <main class="raster">
+        <section class="spalte-ergebnis" aria-labelledby="ergebnis-titel">
+          <div class="karte ergebnis" id="ergebnis-karte">
+            <h2 id="ergebnis-titel" class="ergebnis-label">Dein möglicher Verdienst</h2>
+            <p class="ergebnis-wert" aria-live="polite" aria-atomic="true"><span id="out-gesamt">7.200 €</span><span class="pro"> / Monat</span></p>
+            <p class="ergebnis-jahr">Hochgerechnet <strong id="out-jahr">86.400 €</strong> im Jahr</p>
+
+            <div class="balken" aria-hidden="true">
+              <span class="balken-fixum" id="balken-fixum"></span>
+              <span class="balken-provision" id="balken-provision"></span>
+            </div>
+            <dl class="kacheln">
+              <div class="kachel">
+                <dt><span class="punkt punkt-fixum" aria-hidden="true"></span>Fixum</dt>
+                <dd id="out-fixum">2.000 €</dd>
+              </div>
+              <div class="kachel">
+                <dt><span class="punkt punkt-provision" aria-hidden="true"></span>Provision</dt>
+                <dd id="out-provision">5.200 €</dd>
+              </div>
+              <div class="kachel">
+                <dt>Termine / Monat</dt>
+                <dd id="out-termine">100</dd>
+              </div>
+              <div class="kachel">
+                <dt>Abschlüsse / Monat</dt>
+                <dd id="out-abschluesse">10</dd>
+              </div>
+            </dl>
+          </div>
+
+          <ul class="hinweise" aria-label="Wichtige Hinweise">
+            <li>Selbstständige Tätigkeit (freie Mitarbeit), keine Festanstellung.</li>
+            <li>Beispielrechnung, keine Verdienstgarantie. Der tatsächliche Verdienst hängt von deiner Leistung ab.</li>
+            <li>Alle Beträge brutto, vor Steuern und Sozialabgaben.</li>
+          </ul>
+        </section>
+
+        <section class="spalte-eingaben" aria-labelledby="eingaben-titel">
+          <div class="karte">
+            <h2 id="eingaben-titel" class="karte-titel">Deine Annahmen</h2>
+            <div class="szenarien" role="group" aria-label="Szenario wählen">
+              <button type="button" class="szenario" data-szenario="einstieg">Einstieg</button>
+              <button type="button" class="szenario" data-szenario="solide">Solide</button>
+              <button type="button" class="szenario" data-szenario="top">Top</button>
+            </div>
+
+            <div class="feld" data-feld="tage">
+              <div class="feld-kopf">
+                <label for="r-tage">Arbeitstage pro Monat</label>
+                <span class="zahl"><input type="number" id="n-tage" inputmode="numeric" aria-label="Arbeitstage pro Monat, Zahl" /><span class="einheit">Tage</span></span>
+              </div>
+              <input type="range" id="r-tage" />
+            </div>
+
+            <div class="feld" data-feld="ziel">
+              <div class="feld-kopf">
+                <label for="r-ziel">Tage mit erreichtem Tagesziel</label>
+                <span class="zahl"><input type="number" id="n-ziel" inputmode="numeric" aria-label="Tage mit erreichtem Tagesziel, Zahl" /><span class="einheit">Tage</span></span>
+              </div>
+              <input type="range" id="r-ziel" aria-describedby="hinweis-ziel" />
+              <p class="feld-hinweis" id="hinweis-ziel">Tagesziel = 200 Anwahlen oder 3,5 Std. Gesprächszeit</p>
+            </div>
+
+            <div class="feld" data-feld="fixum">
+              <div class="feld-kopf">
+                <label for="r-fixum">Tagesfixum bei erreichtem Ziel</label>
+                <span class="zahl"><input type="number" id="n-fixum" inputmode="numeric" aria-label="Tagesfixum in Euro, Zahl" /><span class="einheit">€</span></span>
+              </div>
+              <input type="range" id="r-fixum" />
+            </div>
+
+            <div class="feld" data-feld="termine">
+              <div class="feld-kopf">
+                <label for="r-termine">Gelegte Termine pro Tag</label>
+                <span class="zahl"><input type="number" id="n-termine" inputmode="decimal" aria-label="Gelegte Termine pro Tag, Zahl" /><span class="einheit">pro Tag</span></span>
+              </div>
+              <input type="range" id="r-termine" />
+            </div>
+
+            <div class="feld" data-feld="quote">
+              <div class="feld-kopf">
+                <label for="r-quote">Abschlussquote der Termine</label>
+                <span class="zahl"><input type="number" id="n-quote" inputmode="numeric" aria-label="Abschlussquote in Prozent, Zahl" /><span class="einheit">%</span></span>
+              </div>
+              <div class="quote-spur">
+                <input type="range" id="r-quote" aria-describedby="hinweis-quote" />
+                <span class="realistisch" id="realistisch-band" aria-hidden="true"><span>realistisch</span></span>
+              </div>
+              <p class="feld-hinweis" id="hinweis-quote">Realistisch sind 10 bis 15 %.</p>
+            </div>
+
+            <div class="feld" data-feld="provision">
+              <div class="feld-kopf">
+                <label for="r-provision">Provision pro Abschluss (Durchschnitt)</label>
+                <span class="zahl"><input type="number" id="n-provision" inputmode="numeric" aria-label="Provision pro Abschluss in Euro, Zahl" /><span class="einheit">€</span></span>
+              </div>
+              <input type="range" id="r-provision" />
+            </div>
+          </div>
+
+          <div class="teilen">
+            <button type="button" class="knopf" id="link-kopieren">Link kopieren</button>
+            <p class="teilen-status" id="teilen-status" role="status" aria-live="polite"></p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="mini-leiste" id="mini-leiste" aria-hidden="true">
+      <span>Dein möglicher Verdienst</span>
+      <strong id="mini-gesamt">7.200 € / Monat</strong>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
