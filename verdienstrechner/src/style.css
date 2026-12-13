@@ -20,8 +20,10 @@ h1, h2, .ergebnis-wert, .kicker { font-family: 'Space Grotesk', 'Inter', system-
 .seite { max-width: 1160px; margin: 0 auto; padding: 24px 16px 120px; }
 
 .kopf { margin: 8px 0 28px; }
-.logo { display: block; height: 44px; width: auto; max-width: 220px; object-fit: contain; }
-.logo-text { display: inline-block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; }
+.logo { display: inline-flex; align-items: center; gap: 12px; color: #211A1A; text-decoration: none; }
+.logo-zeichen { width: 38px; height: 38px; flex: none; }
+.logo-name { display: flex; flex-direction: column; font-family: 'PT Serif', Georgia, serif; font-size: 19px; line-height: .95; }
+.logo-name span:first-child { font-weight: 700; }
 .kicker { margin: 28px 0 8px; font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--orange-dunkel); }
 h1 { margin: 0; font-size: clamp(30px, 6vw, 52px); line-height: 1.08; font-weight: 700; letter-spacing: -.01em; }
 .einleitung { margin: 14px 0 0; max-width: 46ch; font-size: 17px; color: var(--text-leise); }

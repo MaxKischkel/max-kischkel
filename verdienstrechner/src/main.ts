@@ -174,12 +174,6 @@ $('link-kopieren').addEventListener('click', async () => {
   window.setTimeout(() => { status.textContent = ''; }, 4000);
 });
 
-// Logo-Platzhalter: ohne /logo.png erscheint der Name als Text
-const logo = $<HTMLImageElement>('logo');
-const ohneLogo = () => { logo.hidden = true; $('logo-text').hidden = false; };
-if (logo.complete && logo.naturalWidth === 0) ohneLogo();
-logo.addEventListener('error', ohneLogo);
-
 // Mini-Leiste am Handy, sobald die Ergebniskarte nicht mehr sichtbar ist
 if ('IntersectionObserver' in window) {
   const leiste = $('mini-leiste');

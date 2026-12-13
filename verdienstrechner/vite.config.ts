@@ -5,6 +5,8 @@ import { defineConfig } from 'vite';
 const site = (process.env.SITE_URL ?? '').replace(/\/$/, '');
 
 export default defineConfig({
+  // Läuft auf kischkel-personal.de unter /vertriebs-rechner/
+  base: '/vertriebs-rechner/',
   plugins: [
     {
       name: 'site-url',

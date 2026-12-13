@@ -3,7 +3,18 @@
 Einseitige Web-App, mit der Bewerberinnen und Bewerber im Vertrieb ihren möglichen Verdienst
 (Tagesfixum plus Provision) live durchrechnen. Ohne Backend, ohne Datenbank, ohne Login.
 
-## Auf Replit veröffentlichen
+## Wo die Seite läuft
+
+Live unter **https://kischkel-personal.de/vertriebs-rechner** (nur per Link).
+Der fertige Build (`dist/`) liegt dafür in der Website unter
+`artifacts/recruiting-ohne-agentur/public/vertriebs-rechner/`; in `artifact.toml` leiten zwei
+Rewrites `/vertriebs-rechner` und `/vertriebs-rechner/` auf dessen `index.html`.
+Nach Änderungen hier: `SITE_URL=https://kischkel-personal.de npm run build` und den Inhalt von
+`dist/` dorthin kopieren (alte Dateien in `assets/` vorher löschen).
+
+## Als eigene Replit-App veröffentlichen (optional)
+
+Achtung: `base` in `vite.config.ts` steht auf `/vertriebs-rechner/`. Für eine eigene Domain auf `/` zurückstellen.
 
 1. Projekt in Replit öffnen. Die Datei `.replit` ist schon eingerichtet.
 2. Oben rechts auf **Deploy** (bzw. **Publish**) klicken und **Static** wählen.
