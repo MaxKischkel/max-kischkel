@@ -2,7 +2,8 @@ import './style.css';
 import { begrenzen, berechne, GRENZEN, REALISTISCHE_QUOTE, STANDARD, SZENARIEN, type Eingaben } from './calc';
 import { euro, ganze, zahl } from './format';
 
-const FELDER = Object.keys(STANDARD) as (keyof Eingaben)[];
+// Das Tagesfixum ist fest (100 €) und nicht einstellbar
+const FELDER = (Object.keys(STANDARD) as (keyof Eingaben)[]).filter((f) => f !== 'fixum');
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const reduziert = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
